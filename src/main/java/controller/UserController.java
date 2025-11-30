@@ -37,6 +37,7 @@ public class UserController {
     public String getAllUsers(Model model) {
         List<User> userList = userService.getAllUserAcc();
         model.addAttribute("users", userList);
+System.out.println("Git Practice");
         return "view";
     }
 
