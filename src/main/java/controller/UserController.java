@@ -38,6 +38,7 @@ public class UserController {
         List<User> userList = userService.getAllUserAcc();
         model.addAttribute("users", userList);
 System.out.println("Git Practice");
+        System.out.println("added second line");
         return "view";
     }
 
